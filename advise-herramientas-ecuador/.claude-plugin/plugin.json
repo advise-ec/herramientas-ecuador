@@ -1,8 +1,8 @@
 {
   "name": "advise-herramientas-ecuador",
   "displayName": "Herramientas de Ecuador · ADVISE.ia",
-  "version": "1.0.0",
-  "description": "Calculadoras de Ecuador para Claude: RUC y cédula, clave de acceso, vencimientos, impuesto a la renta, retenciones e IVA del SRI; décimos, liquidación, sueldo neto con aportes al IESS y horas extra; días de cartera, punto de equilibrio e indicadores financieros. Gratis, sin cuenta y con la base legal en cada respuesta.",
+  "version": "1.1.0",
+  "description": "Calculadoras de Ecuador para Claude: RUC y cédula, clave de acceso, vencimientos, impuesto a la renta, retenciones e IVA del SRI; décimos, liquidación, sueldo neto con aportes al IESS y horas extra; días de cartera, punto de equilibrio e indicadores financieros; y las cifras 2025 de 14.488 empresas en la Superintendencia de Compañías. Gratis, sin cuenta y con la fuente en cada respuesta.",
   "author": {
     "name": "ADVISE.ia",
     "url": "https://advise.ec"
@@ -19,6 +19,8 @@
     "nomina",
     "laboral",
     "finanzas",
-    "contabilidad"
+    "contabilidad",
+    "empresas",
+    "supercias"
   ]
 }

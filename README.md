@@ -1,13 +1,13 @@
 # Herramientas de Ecuador · ADVISE.ia
 
-Calculadoras de Ecuador para Claude y otros asistentes de inteligencia artificial: un conector MCP público y gratuito, y un plugin para Claude. Las publica [ADVISE.ia](https://advise.ec/?ref=github), empresa de inteligencia artificial (IA) en Ecuador que implementa Claude en empresas medianas y grandes.
+Calculadoras de Ecuador y cifras de 14.488 empresas para Claude y otros asistentes de inteligencia artificial: un conector MCP público y gratuito, y un plugin para Claude. Las publica [ADVISE.ia](https://advise.ec/?ref=github), empresa de inteligencia artificial (IA) en Ecuador que implementa Claude en empresas medianas y grandes.
 
 ## Qué hay aquí
 
-- **El conector «Herramientas de Ecuador»:** un servidor MCP en `https://mcp.advise.ec/mcp`, sin cuenta ni clave, con 14 herramientas. Está en el directorio de conectores de Claude desde el 30 de noviembre de 2026 y en el registro de MCP ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io)) como `ec.advise/herramientas-ecuador`. Su ficha para ese registro está en [`server.json`](server.json).
+- **El conector «Herramientas de Ecuador»:** un servidor MCP en `https://mcp.advise.ec/mcp`, sin cuenta ni clave, con 15 herramientas. Está en el directorio de conectores de Claude desde el 30 de noviembre de 2026 y en el registro de MCP ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io)) como `ec.advise/herramientas-ecuador`. Su ficha para ese registro está en [`server.json`](server.json).
 - **El plugin [`advise-herramientas-ecuador`](advise-herramientas-ecuador/):** el mismo conector más tres skills que le indican a Claude cómo usarlo bien: impuestos y SRI, nómina, y finanzas de la empresa.
 
-## Las 14 herramientas
+## Las 15 herramientas
 
 | Herramienta | Qué hace | Explicación |
 |---|---|---|
@@ -25,8 +25,9 @@ Calculadoras de Ecuador para Claude y otros asistentes de inteligencia artificia
 | `calcular_dias_de_cartera` | Días de cartera y caja que se libera cobrando más rápido | [Días de cartera](https://advise.ec/herramientas/calculadora-dias-de-cartera/?ref=github) |
 | `calcular_punto_de_equilibrio` | Punto de equilibrio en unidades y en ventas | [Punto de equilibrio](https://advise.ec/herramientas/calculadora-punto-de-equilibrio/?ref=github) |
 | `calcular_indicadores_financieros` | Liquidez, endeudamiento y rentabilidad con las fórmulas de la Superintendencia de Compañías | [Indicadores financieros](https://advise.ec/herramientas/calculadora-indicadores-financieros/?ref=github) |
+| `consultar_empresa_supercias` | Por razón social o RUC, las cifras 2025 que una de las 14.488 empresas medianas y grandes presentó a la Superintendencia de Compañías: ventas, utilidad, activos, patrimonio, impuesto a la renta, empleados, evolución e indicadores | [Empresas del Ecuador en cifras](https://advise.ec/empresas/?ref=github) |
 
-Cada respuesta trae la base legal, el aviso cuando el resultado es referencial y el enlace a su explicación en advise.ec.
+Cada cálculo trae la base legal, el aviso cuando el resultado es referencial y el enlace a su explicación en advise.ec. Cada consulta de empresa trae el año, la fuente (Superintendencia de Compañías, Valores y Seguros) y el enlace a su ficha en advise.ec; no da datos de personas.
 
 ## Cómo usarlo
 
@@ -49,7 +50,7 @@ claude mcp add --transport http herramientas-ecuador https://mcp.advise.ec/mcp
 
 ## Datos y privacidad
 
-El plugin no guarda nada. Cuando un asistente usa una herramienta, envía a `mcp.advise.ec` solo los datos de ese cálculo, por ejemplo un sueldo, unas fechas o un RUC. El servidor responde y no guarda esos datos: solo anota qué herramienta se usó, si funcionó, cuánto tardó y el nombre de la aplicación que se conectó. Aviso de privacidad: https://advise.ec/privacidad/
+El plugin no guarda nada. Cuando un asistente usa una herramienta, envía a `mcp.advise.ec` solo los datos de ese cálculo, por ejemplo un sueldo, unas fechas, un RUC o el nombre de una empresa. El servidor responde y no guarda esos datos: solo anota qué herramienta se usó, si funcionó, cuánto tardó y el nombre de la aplicación que se conectó. Aviso de privacidad: https://advise.ec/privacidad/
 
 Más sobre el conector: https://advise.ec/herramientas/mcp-herramientas-ecuador/?ref=github
 

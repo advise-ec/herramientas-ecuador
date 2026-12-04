@@ -10,7 +10,7 @@
     {
       "name": "advise-herramientas-ecuador",
       "source": "./advise-herramientas-ecuador",
-      "description": "Calculadoras de Ecuador para Claude: SRI, nómina e indicadores financieros, con la base legal en cada respuesta."
+      "description": "Calculadoras de Ecuador para Claude (SRI, nómina e indicadores financieros) y las cifras de 14.488 empresas en la Superintendencia de Compañías."
     }
   ]
 }
