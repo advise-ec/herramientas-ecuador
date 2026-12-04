@@ -1,0 +1,23 @@
+{
+  "name": "advise-herramientas-ecuador",
+  "displayName": "Herramientas de Ecuador · ADVISE.ia",
+  "version": "1.0.0",
+  "description": "Calculadoras de Ecuador para Claude: RUC y cédula, clave de acceso, vencimientos, impuesto a la renta, retenciones e IVA del SRI; décimos, liquidación, sueldo neto con aportes al IESS y horas extra; días de cartera, punto de equilibrio e indicadores financieros. Gratis, sin cuenta y con la base legal en cada respuesta.",
+  "author": {
+    "name": "ADVISE.ia",
+    "url": "https://advise.ec"
+  },
+  "homepage": "https://advise.ec/herramientas/mcp-herramientas-ecuador/",
+  "repository": "https://github.com/advise-ec/herramientas-ecuador",
+  "license": "MIT",
+  "keywords": [
+    "ecuador",
+    "sri",
+    "iess",
+    "impuestos",
+    "nomina",
+    "laboral",
+    "finanzas",
+    "contabilidad"
+  ]
+}

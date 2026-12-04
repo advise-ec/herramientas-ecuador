@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ec.advise/herramientas-ecuador",
+  "title": "Herramientas de Ecuador · ADVISE.ia",
+  "description": "Calculadoras gratis de Ecuador: RUC, clave y plazos del SRI, renta, retenciones, IVA y laborales.",
+  "version": "1.0.0",
+  "websiteUrl": "https://advise.ec/herramientas/mcp-herramientas-ecuador/",
+  "icons": [
+    {
+      "src": "https://mcp.advise.ec/icono-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.advise.ec/mcp"
+    }
+  ]
+}

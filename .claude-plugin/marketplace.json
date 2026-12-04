@@ -1,0 +1,16 @@
+{
+  "name": "advise-ec",
+  "owner": {
+    "name": "ADVISE.ia"
+  },
+  "metadata": {
+    "description": "Plugins de ADVISE.ia para Claude con herramientas de Ecuador."
+  },
+  "plugins": [
+    {
+      "name": "advise-herramientas-ecuador",
+      "source": "./advise-herramientas-ecuador",
+      "description": "Calculadoras de Ecuador para Claude: SRI, nómina e indicadores financieros, con la base legal en cada respuesta."
+    }
+  ]
+}
