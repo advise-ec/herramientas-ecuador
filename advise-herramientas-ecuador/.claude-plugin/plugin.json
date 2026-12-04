@@ -8,6 +8,7 @@
     "url": "https://advise.ec"
   },
   "homepage": "https://advise.ec/herramientas/mcp-herramientas-ecuador/",
+  "privacyPolicyUrl": "https://advise.ec/privacidad/",
   "repository": "https://github.com/advise-ec/herramientas-ecuador",
   "license": "MIT",
   "keywords": [
